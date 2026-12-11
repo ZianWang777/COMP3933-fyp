@@ -1,0 +1,35 @@
+# Meeting Log — 11 Dec 2026
+
+Prepared by Zian Wang
+
+## Meeting details
+
+- **Meeting:** Final-year project, third group supervision meeting
+- **Date and time:** Friday 11 Dec 2026, afternoon
+- **Supervisor:** Hamish Carr
+
+## Discussion
+
+### 1. My project area
+
+- Most of my papers were about terrain and procedural modelling. I said I'm most interested in road generation, which Hamish counts as part of terrain.
+- Other students also chose terrain, so we each need to work on a different part of it.
+
+### 2. From papers to a project
+
+- A paper is often a year of work by a final-year PhD student using years of their own code, so copying it might be too much for an undergrad project.
+- Also, one paper isn't always the best solution. The ten were just a starting point.
+- Next step: a literature survey, to find a part I can actually do that isn't a dead end.
+
+### 3. How to do the literature survey
+
+- References between papers form a graph, so go breadth-first: check all the references in a batch. If many cite the same paper, it's probably important.
+- Use Google Scholar to see who cites a paper, follow key authors (for terrain: Eric Galin, Eric Guérin, Marie-Paule Cani, Guillaume Cordonnier) and check the journals that keep coming up.
+- No need to read everything: find what each paper adds (usually in the intro), then read the original one they all build on. Expect 20–30 key papers out of 100–200.
+- Keep track of the papers and references and group them to see how the ideas fit. Ask Hamish if stuck. No ChatGPT or similar tools for this.
+
+## Next meeting
+
+- **Date and time:** after the January exams, time not decided yet
+- **Before then:** do the literature survey and work out what I can realistically do.
+- **Scheduling:** we agree as a group on some times when nobody has classes, and send them to Hamish around the second week of January.
